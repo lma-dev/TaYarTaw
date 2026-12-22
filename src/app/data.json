@@ -1,5 +1,13 @@
 {
-  "subtitle": "ချမ်းမြေ့ဆရာတော်ဘဒ္ဒန္တတိလောက",
+  "invitationTitle": "ဖိတ်ကြားလွှာ",
+  "envelopeTitle": "တရားပွဲ ဖိတ်ကြားလွှာ",
+  "openInvitationLabel": "ဖိတ်ကြားလွှာ ဖွင့်ရန်",
+  "envelopeHint": "ဖိတ်စာဖွင့်ရန် စာအိတ်ကို နှိပ်ပါ",
+  "eventDetailsLabel": "အခမ်းအနား အချက်အလက်များ",
+  "dateLabel": "နေ့ရက်",
+  "guideLabel": "ဝင်ရောက်နည်း လမ်းညွှန်",
+  "teacherTitle": "ချမ်းမြေ့ဆရာတော်",
+  "teacherName": "ဘဒ္ဒန္တတိလောက",
   "subtitleDetail": "မိုးကုတ်ဝိပဿနာကမ္မဋ္ဌာနာစရိယ၊",
   "monastery": "ဒဂုံမြို့သစ်အရှေ့ပိုင်းမြို့နယ်",
   "badgeText": "(34)ကြိမ်မြောက် တရားပွဲဖိတ်ကြားလွှာ",
@@ -35,5 +43,175 @@
   "feedbackForm": {
     "label": "အကြံပြုချက် ပေးပို့ရန်",
     "url": "https://forms.gle/nb8cpmSsSzYQ83Sr9"
+  },
+  "metadata": {
+    "title": "TaYarTaw — You're Invited",
+    "description": "A premium digital invitation experience"
+  },
+  "guide": {
+    "homeLabel": "ပင်မစာမျက်နှာ",
+    "title": "Online တရားပွဲ ဝင်ရောက်နည်း လမ်းညွှန်",
+    "website": {
+      "title": "ဖိတ်ကြားလွှာ Website ဖွင့်နည်း",
+      "description": "Messenger, Line, Viber စသည်တို့မှ ရရှိထားသော Website Link ကို နှိပ်ပါ။ ဖုန်း (သို့) ကွန်ပျူတာ ဘယ်မှာ ဖွင့်ဖွင့် အဆင်ပြေပါတယ်။",
+      "instruction": {
+        "title": "Link ကို နှိပ်လိုက်ရုံပါ",
+        "description": "Chrome, Safari ကဲ့သို့ Browser မှာ အလိုအလျောက် ပွင့်လာပါမယ်"
+      },
+      "notice": {
+        "title": "Link ပွင့်မလာရင်:",
+        "description": "Link ကို copy လုပ်ပြီး Chrome browser မှာ paste လုပ်ကာ ဖွင့်ပါ။"
+      }
+    },
+    "schedule": {
+      "title": "ရက်စွဲနှင့် အချိန် စစ်ဆေးပါ",
+      "description": "Website ထဲဝင်ရောက်လျှင် စာအိတ်ကို နှိပ်ပြီး ဖိတ်ကြားလွှာကို ဖွင့်ပါ။ တရားပွဲ ကျင်းပမည့် ရက်စွဲနှင့် အချိန်ကို တွေ့ရပါမယ်။",
+      "notice": {
+        "title": "သတိပြုရန်:",
+        "description": "ဂျပန်မှာ ရှိသူများ JST အချိန်ကို ကြည့်ပါ။ မြန်မာမှာ ရှိသူများ MMT အချိန်ကို ကြည့်ပါ။"
+      }
+    },
+    "meeting": {
+      "title": "Meeting ထဲ ဝင်ရောက်ပါ",
+      "description": "အချိန်ရောက်လျှင် Meeting Link ခလုတ်ကို နှိပ်ပါ။",
+      "linkInstructions": [
+        {
+          "title": "Meeting Link ၁ ကို အရင်နှိပ်ပါ",
+          "description": "ပထမဆုံး ဤ Link မှ ဝင်ရောက်ပါ။ ဓမ္မမိတ်ဆွေ အားလုံး Link ၁ ကို အရင် ဝင်ရပါမယ်။"
+        },
+        {
+          "title": "Link ၁ ပြီးဆုံးလျှင် Link ၂ ကို ဆက်ဝင်ပါ",
+          "description": "Meeting Link တစ်ခုသည် ၁ နာရီသာ သုံးနိုင်ပါတယ်။ Link ၁ အချိန်ကုန်ဆုံးလျှင် Link ၂ ကို နှိပ်ပြီး ဆက်လက်ဝင်ရောက်ပါ။"
+        }
+      ],
+      "instructionsTitle": "ခလုတ်နှိပ်ပြီးနောက် -",
+      "instructions": [
+        [
+          {
+            "text": "Google Meet app (သို့) browser မှာ Meeting ပွင့်လာပါမယ်"
+          }
+        ],
+        [
+          {
+            "text": "\"Join now\"",
+            "bold": true
+          },
+          {
+            "text": " (သို့) "
+          },
+          {
+            "text": "\"ယခုပါဝင်ရန်\"",
+            "bold": true
+          },
+          {
+            "text": " ခလုတ်ကို နှိပ်ပါ"
+          }
+        ],
+        [
+          {
+            "text": "Microphone ကို "
+          },
+          {
+            "text": "ပိတ်ထားပါ",
+            "bold": true
+          },
+          {
+            "text": " (Mute)"
+          }
+        ],
+        [
+          {
+            "text": "Camera ကို "
+          },
+          {
+            "text": "ဖွင့်ထားပါ",
+            "bold": true
+          }
+        ]
+      ],
+      "notice": {
+        "title": "အရေးကြီး:",
+        "description": "Link ၁ ကို အရင်ဝင်ပါ။ Link ၁ အချိန်ကုန်ဆုံးသွားလျှင် Link ၂ ကို ဆက်ဝင်ပါ။"
+      }
+    },
+    "etiquette": {
+      "title": "Meeting ထဲရောက်ပြီးနောက်",
+      "items": [
+        {
+          "icon": "🔇",
+          "title": "Microphone ပိတ်ထားပါ",
+          "description": "အသံ မဝင်ရောက်စေရန်"
+        },
+        {
+          "icon": "📹",
+          "title": "Camera ဖွင့်ထားပါ",
+          "description": "တရားပွဲတွင် ပါဝင်နေကြောင်း ပြသရန်"
+        },
+        {
+          "icon": "📶",
+          "title": "WiFi သုံးပါ",
+          "description": "Mobile data ထက် WiFi ပိုကောင်းပါတယ်"
+        }
+      ]
+    },
+    "feedback": {
+      "title": "အကြံပြုချက် ပေးပို့ခြင်း",
+      "descriptionBeforeLabel": "တရားပွဲ ပြီးဆုံးပြီးနောက် ပင်မစာမျက်နှာရှိ",
+      "descriptionAfterLabel": "ခလုတ်ကို နှိပ်ပါ။",
+      "instructions": [
+        [
+          {
+            "text": "ခလုတ်ကို နှိပ်ပါ — Google Form ပွင့်လာပါမယ်"
+          }
+        ],
+        [
+          {
+            "text": "မေးခွန်းများကို ဖြေပါ"
+          }
+        ],
+        [
+          {
+            "text": "\"Submit\"",
+            "bold": true
+          },
+          {
+            "text": " ခလုတ်နှိပ်ပြီး ပေးပို့ပါ"
+          }
+        ]
+      ],
+      "notice": {
+        "title": "သင့်အကြံပြုချက်သည်",
+        "description": "နောင်တရားပွဲများ ပိုမိုကောင်းမွန်စေရန် များစွာ အထောက်အကူပြုပါတယ်။ 🙏"
+      }
+    },
+    "troubleshooting": {
+      "title": "ပြဿနာ ဖြေရှင်းခြင်း",
+      "items": [
+        {
+          "title": "Meeting ဝင်လို့ မရပါ",
+          "description": "Link ၂ ကို ပြောင်းနှိပ်ပါ။ နှစ်ခုလုံးမရရင် Internet ချိတ်ဆက်မှုကို စစ်ဆေးပါ။"
+        },
+        {
+          "title": "အသံ မကြားရပါ",
+          "description": "ဖုန်း/ကွန်ပျူတာ volume ကို တိုးပါ။ Speaker icon ကို စစ်ဆေးပါ။"
+        },
+        {
+          "title": "ရုပ်ထွက် ပြတ်တောက်နေပါတယ်",
+          "description": "Camera ပိတ်ပါ။ WiFi နဲ့ ချိတ်ဆက်ပါ။ မလိုအပ်သော app များ ပိတ်ပါ။"
+        },
+        {
+          "title": "Google Meet app မရှိပါ",
+          "description": "App Store / Play Store မှ \"Google Meet\" ကို download ရယူပါ။ App မသုံးပဲ browser မှာလည်း ဝင်နိုင်ပါတယ်။"
+        },
+        {
+          "title": "Feedback Form ပွင့်မလာပါ",
+          "description": "Browser ကို refresh လုပ်ပြီး ထပ်ကြိုးစားပါ။ Chrome browser ကို အသုံးပြုပါ။"
+        }
+      ]
+    },
+    "footer": {
+      "title": "🙏 သာဓု သာဓု သာဓု 🙏",
+      "description": "ဓမ္မမိတ်ဆွေများ အကုန်လုံး ကိုယ်စိတ်နှလုံး ကျန်းမာချမ်းသာကြပါစေ။"
+    }
   }
 }

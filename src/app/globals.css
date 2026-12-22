@@ -143,3 +143,274 @@
 .animate-fade-in {
   animation: fade-in 0.5s ease-out both;
 }
+/* The invitation uses a white paper palette inspired by Bagan at dawn. */
+.invitation-site {
+  --ink: #263c31;
+  --soft-ink: #485b4c;
+  --gold: #ae9460;
+  --line: #d8d9c7;
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-inter), "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar Text", "Pyidaungsu", sans-serif;
+  text-align: center;
+  overflow: clip;
+}
+
+.bagan-scene {
+  width: 100%;
+  height: clamp(240px, 40vw, 580px);
+  background-image: url('/bagan-dawn.webp');
+  background-position: center bottom;
+  background-size: min(100%, 1440px) auto;
+  background-repeat: no-repeat;
+}
+
+.invitation-cover {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: 3rem 1.25rem 5rem;
+  background: radial-gradient(ellipse at 50% 48%, #f4f5ee 0%, #fffdf9 58%, #fff 88%);
+}
+
+.cover-content, .hero-copy {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 850px);
+}
+
+.invitation-eyebrow {
+  font-size: clamp(.88rem, 1.5vw, 1.05rem);
+  font-weight: 500;
+  line-height: 2;
+  color: var(--soft-ink);
+  text-wrap: balance;
+}
+
+.cover-title {
+  font-size: clamp(1.25rem, 2.3vw, 1.95rem);
+  font-weight: 600;
+  line-height: 1.9;
+  text-wrap: balance;
+  margin: 0 0 2.25rem;
+  transition: opacity .25s ease;
+}
+
+.envelope-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  cursor: pointer;
+  width: min(100%, 540px);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.envelope-button:focus-visible { outline: 2px solid #526d51; outline-offset: 10px; border-radius: 8px; }
+.envelope-button:disabled { cursor: default; }
+.envelope {
+  --flap-paper: linear-gradient(155deg, #789276, #58745d 58%, #4c6952);
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.58;
+  perspective: 900px;
+  filter: drop-shadow(0 24px 28px #344b3c35) drop-shadow(0 3px 5px #354a3920);
+  transition: transform .35s ease, filter .35s ease;
+}
+.envelope-button:not(:disabled):hover .envelope {
+  transform: translateY(-6px);
+  filter: drop-shadow(0 30px 32px #344b3c3d) drop-shadow(0 4px 6px #354a3920);
+}
+.envelope-button:not(:disabled):active .envelope { transform: scale(.985); }
+.envelope-back, .envelope-front, .envelope-flap {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+}
+.envelope-back { background: #304d3c; border: 1px solid #2c4938; }
+.envelope-letter {
+  position: absolute;
+  inset: 6% 7% 5%;
+  background: #fffdf5;
+  border: 1px solid #bda779;
+  box-shadow: inset 0 0 0 5px #fffdf5, inset 0 0 0 6px #e5d8bb;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 1.65rem .75rem;
+}
+.envelope-letter-title { font-size: clamp(1rem, 2.7vw, 1.4rem); font-weight: 700; line-height: 1.8; visibility: hidden; }
+.is-opening .envelope-letter-title { visibility: visible; }
+.envelope-front {
+  background: linear-gradient(110deg, #3e5c46, #2f4c39 52%, #3b5843);
+  clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+  z-index: 3;
+  border: 1px solid #344f3b;
+}
+.envelope-front::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(0 100%, 50% 43%, 100% 100%);
+  background: linear-gradient(180deg, #789074, #536e54 88%, #4b644c);
+}
+.envelope-flap {
+  background: var(--flap-paper);
+  clip-path: polygon(0 0, 100% 0, 50% 65%);
+  transform-origin: top center;
+  transition: transform .55s ease, z-index 0s .28s;
+  z-index: 4;
+  border: 1px solid #68816a;
+}
+.envelope-flap::before, .envelope-flap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.envelope-flap::before {
+  background: linear-gradient(105deg, #c8ac70, #f1ddb0 48%, #b89c5e);
+  clip-path: polygon(3.5% 4.5%, 96.5% 4.5%, 50% 60.5%);
+}
+.envelope-flap::after {
+  background: var(--flap-paper);
+  clip-path: polygon(4.5% 5.5%, 95.5% 5.5%, 50% 59%);
+}
+.envelope-seal {
+  position: absolute;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(55px, 7vw, 76px);
+  height: clamp(55px, 7vw, 76px);
+  background: radial-gradient(circle at 37% 26%, #f8e6b3, #d1ae68 64%, #b7914d);
+  border: 2px solid #b29456;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 3px #e8cf95, inset 0 0 0 5px #b99c63, 0 5px 9px #223b3163;
+  transition: opacity .2s ease;
+}
+.is-opening .envelope-seal { opacity: 0; }
+.is-opening .envelope-flap { transform: rotateX(180deg); z-index: 1; }
+.envelope-caption {
+  margin: 2rem 0 0;
+  font-size: clamp(.9rem, 1.5vw, 1.15rem);
+  font-weight: 500;
+  line-height: 1.9;
+  color: var(--soft-ink);
+  transition: opacity .25s ease;
+}
+.cover-content:has(.is-opening) .cover-title,
+.cover-content:has(.is-opening) .envelope-caption { opacity: 0; }
+.information-hero { display: flex; flex-direction: column; align-items: center; padding-top: clamp(2.5rem, 5vw, 4rem); }
+.hero-copy {
+  z-index: 11;
+  max-width: 720px;
+  padding-inline: 1.25rem;
+}
+.hero-emblem-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 auto 1.3rem;
+}
+.hero-emblem-row::before, .hero-emblem-row::after {
+  content: "";
+  width: clamp(28px, 6vw, 62px);
+  height: 1px;
+  background: #ddcda8;
+}
+.hero-emblem {
+  display: grid;
+  place-items: center;
+  width: 82px;
+  height: 82px;
+  flex: 0 0 auto;
+  border: 1px solid #d6c49e;
+  border-radius: 50%;
+  background: #faf7ee;
+  box-shadow: inset 0 0 0 4px #fffdf8;
+  color: #9b793c;
+}
+.hero-lotus { width: 46px; height: auto; }
+.seal-lotus {
+  width: 58%;
+  height: auto;
+  filter: drop-shadow(0 1px 0 #f6dfaa);
+}
+.information-hero .teacher-name {
+  font-size: clamp(1.3rem, 2.65vw, 1.85rem);
+  font-weight: 600;
+  line-height: 1.8;
+  margin: .8rem auto 1rem;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.teacher-honorific, .teacher-personal-name { display: block; }
+.teacher-honorific {
+  font-size: clamp(1rem, 1.8vw, 1.3rem);
+  font-weight: 500;
+  color: #4b6250;
+  margin-bottom: .2rem;
+}
+.information-hero .teacher-name:focus { outline: none; }
+.information-hero .teacher-name::after {
+  content: "";
+  display: block;
+  width: 52px;
+  height: 1px;
+  margin: .85rem auto 0;
+  background: var(--gold);
+}
+.teacher-details { font-size: clamp(.9rem, 1.6vw, 1rem); line-height: 2.1; color: var(--soft-ink); margin-top: .5rem; text-wrap: balance; }
+.hero-scroll { display: inline-grid; place-items: center; width: 44px; height: 44px; margin: 1.4rem 0 .65rem; border: 1px solid #b7c4ae; background: #f6f8f2; border-radius: 50%; transition: background .2s ease; }
+.hero-scroll:hover { background: #e9efe3; }
+.invitation-intro, .meeting-section { position: relative; padding: 4.5rem 1.5rem; max-width: 880px; margin: auto; }
+.invitation-intro { scroll-margin-top: 1rem; }
+.invitation-information h2 { font-size: clamp(1.5rem, 3vw, 2.3rem); font-weight: 700; line-height: 1.65; margin: .8rem 0 1.6rem; }
+.invitation-intro p { font-size: clamp(1rem, 2vw, 1.2rem); line-height: 2.2; color: var(--soft-ink); margin: 1rem 0; text-wrap: pretty; }
+.invitation-intro .invitation-greeting { color: var(--ink); font-weight: 600; }
+.invitation-ornament { display: flex; align-items: center; justify-content: center; gap: .75rem; color: var(--gold); }
+.invitation-ornament span { width: 56px; height: 1px; background: var(--line); }
+.event-details { position: relative; margin: 0 auto; width: min(90%, 1040px); padding: 2.5rem 1.5rem 3rem; border-block: 1px solid var(--line); }
+.event-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.event-item + .event-item { border-left: 1px solid var(--line); }
+.event-label { display: flex; align-items: center; justify-content: center; gap: .4rem; color: var(--soft-ink); font-size: .9rem; line-height: 1.9; }
+.event-value { font-size: clamp(1.25rem, 3vw, 2rem); font-weight: 600; font-variant-numeric: tabular-nums; margin: .6rem 0 .3rem; }
+.event-note { font-size: .9rem; color: var(--soft-ink); line-height: 1.9; }
+.meeting-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; }
+.meeting-link { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-width: 156px; padding: .9rem 1.5rem; border: 1px solid #a4b29b; border-radius: 8px; font-weight: 600; background: #f4f7f0; transition: background .2s; }
+.meeting-link.primary { background: #526d51; border-color: #526d51; color: white; }
+.meeting-link:hover { background: #e6ede0; }
+.meeting-link.primary:hover { background: #415940; }
+.support-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 2rem; margin-top: 2rem; }
+.support-links a { display: flex; align-items: center; gap: .5rem; color: var(--soft-ink); font-size: .9rem; line-height: 1.9; text-decoration: underline; text-underline-offset: 5px; }
+@media (max-width: 600px) {
+  .bagan-scene { height: clamp(205px, 49vw, 290px); background-size: auto 170%; }
+  .invitation-cover { padding-inline: 1.5rem; }
+  .information-hero { padding-top: 2.5rem; }
+  .hero-emblem { width: 70px; height: 70px; }
+  .hero-lotus { width: 40px; }
+  .envelope-button { width: min(100%, 420px); }
+  .cover-title { margin-bottom: 1.75rem; }
+  .envelope-seal { width: 54px; height: 54px; }
+  .envelope-caption { margin-top: 1.75rem; }
+  .invitation-intro, .meeting-section { padding: 3.5rem 1.25rem; }
+  .event-details { padding: 2rem .5rem; }
+  .event-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 0; }
+  .event-item:first-child { grid-column: 1 / -1; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+  .event-item:nth-child(2) { border-left: 0; }
+  .meeting-links { gap: .65rem; }
+  .meeting-link { min-width: 130px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .envelope, .envelope-flap, .envelope-seal, .cover-title, .envelope-caption { transition: none; }
+}
